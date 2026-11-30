@@ -10,12 +10,10 @@ Agora: desenvolvendo o [mapeador-imagens-excel](https://github.com/GabrielMoreir
 
 |  |  |
 |---|---|
-| **Linguagens** | Python / SQL |
+| **Linguagens** | Python / SQL / Java |
 | **Dados** | pandas / SQLAlchemy / Parquet |
-| **Banco de dados** | PostgreSQL |
-| **Testes** | pytest / Vitest |
+| **Banco de dados** | PostgreSQL / Microsoft SQL Server |
 | **Análise e BI** | Power BI / Excel |
-| **Automação** | n8n |
 | **Controle de versão** | Git / GitHub |
 
 ## Projetos em destaque
