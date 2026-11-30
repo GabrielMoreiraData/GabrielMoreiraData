@@ -22,7 +22,11 @@ Agora: desenvolvendo o [mapeador-imagens-excel](https://github.com/GabrielMoreir
 
 Aplicação web que insere até 8 fotos em um modelo `.xlsx`, com prévia, reordenação e download do relatório pronto. Todo o processamento acontece no navegador, sem enviar arquivos para servidor.
 
-`JavaScript` `ExcelJS` `HTML` `CSS` `GitHub Pages`
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)
+![ExcelJS](https://img.shields.io/badge/ExcelJS-4.x-217346?logo=microsoftexcel&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-3-1572B6?logo=css3&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?logo=githubpages&logoColor=white)
 
 [Ver demo](https://gabrielmoreiradata.github.io/mapeador-imagens-excel/)
 
