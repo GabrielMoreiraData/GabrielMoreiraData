@@ -1,27 +1,35 @@
-## Olá, eu sou o Gabriel! 
+## Olá, eu sou o Gabriel! 👋
 
-Apaixonado por transformar processos manuais em soluções práticas com código. Tenho focado meus estudos na construção de lógicas robustas com Java e Python, além de HTML, CSS e JavaScript para a criação de aplicações web interativas. Sempre busco aplicar o que aprendo no desenvolvimento de projetos reais que unem regras de negócio e estruturação de dados.
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em Engenharia de Dados e desenvolvimento back-end.
 
-## Sobre mim
+Gosto da parte do software que ninguém vê: a lógica, os dados e a estrutura que fazem uma ideia funcionar de verdade. Quase tudo o que está aqui começou como algo que eu queria entender construindo.
 
-- 🎓 Graduando em Análise e Desenvolvimento de Sistemas (2º semestre)
-- 🥇 Medalhisa Ouro na Olímpiada de Matemática (OLISP)
-- 📊 Atuação prática: Estruturação de bases de dados e lógica condicional avançada (Excel).
-- 🌟 Formação complementar: Visão de negócios, otimização de processos e letramento digital pelo Senac
-<h3>Tecnologias e linguagens 💻</h3>
-<div>
-  <img align="center" alt="HTML5" height="40" width="40" src="https://cdn.simpleicons.org/html5/E34F26.svg" />
-  <img align="center" alt="JavaScript" height="40" width="40" src="https://cdn.simpleicons.org/javascript/F7DF1E.svg" />
-  <img align="center" alt="Python" height="40" width="40" src="https://cdn.simpleicons.org/python/3776AB.svg" />
-  <img align="center" alt="Java" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <img align="center" alt="Banco de Dados" height="40" width="40" src="https://img.icons8.com/color/48/database.png" />
-  <img align="center" alt="Excel" height="40" width="40" src="https://img.icons8.com/color/48/microsoft-excel-2019.png" />
-  <img align="center" alt="Power BI" height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
-</div>
+Agora: desenvolvendo o [mapeador-imagens-excel](https://github.com/GabrielMoreiraData/mapeador-imagens-excel), uma aplicação que automatiza a inserção de fotos em relatórios de ensaio no Excel — e aprofundando os estudos em Python e SQL para engenharia de dados.
 
-<h3>🛠️ Ferramentas de desenvolvimento</h3>
-<div>
-  <img align="center" alt="Databricks" height="40" width="40" src="https://cdn.simpleicons.org/databricks/FF3621.svg" />
-  <img align="center" alt="Tableau" height="40" width="40" src="https://img.icons8.com/color/48/tableau-software.png" />
-  <img align="center" alt="n8n" height="40" width="40" src="https://cdn.simpleicons.org/n8n/EA4B71.svg" />
-</div>
+## Ferramentas
+
+|  |  |
+|---|---|
+| **Linguagens** | Python / SQL |
+| **Dados** | pandas / SQLAlchemy / Parquet |
+| **Banco de dados** | PostgreSQL |
+| **Testes** | pytest / Vitest |
+| **Análise e BI** | Power BI / Excel |
+| **Automação** | n8n |
+| **Controle de versão** | Git / GitHub |
+
+## Projetos em destaque
+
+### [mapeador-imagens-excel](https://github.com/GabrielMoreiraData/mapeador-imagens-excel)
+
+Aplicação web que insere até 8 fotos em um modelo `.xlsx`, com prévia, reordenação e download do relatório pronto. Todo o processamento acontece no navegador, sem enviar arquivos para servidor.
+
+`JavaScript` `ExcelJS` `HTML` `CSS` `GitHub Pages`
+
+[Ver demo](https://gabrielmoreiradata.github.io/mapeador-imagens-excel/)
+
+**Também:** [Exercícios e projetos em Python](https://github.com/GabrielMoreiraData/academico-python) · [Estudos de Engenharia de Dados](https://github.com/GabrielMoreiraData/estudos-python-engenharia-de-dados)
+
+## Onde me encontrar
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-moreira-ba15a6309)
