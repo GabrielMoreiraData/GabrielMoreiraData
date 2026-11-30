@@ -1,6 +1,6 @@
 ## Olá, eu sou o Gabriel! 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas, com foco em Engenharia de Dados.
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em Dados.
 
 Gosto da parte do software que ninguém vê: a lógica, os dados e a estrutura que fazem uma ideia funcionar de verdade. Quase tudo o que está aqui começou como algo que eu queria entender construindo.
 
