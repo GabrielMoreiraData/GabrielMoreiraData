@@ -16,7 +16,7 @@ Agora: desenvolvendo o [mapeador-imagens-excel](https://github.com/GabrielMoreir
 | **Análise e BI** | Power BI / Excel |
 | **Controle de versão** | Git / GitHub |
 
-## Projetos em destaque
+## Projeto em destaque
 
 ### [mapeador-imagens-excel](https://github.com/GabrielMoreiraData/mapeador-imagens-excel)
 
