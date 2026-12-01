@@ -30,7 +30,7 @@ Aplicação web que insere até 8 fotos em um modelo `.xlsx`, com prévia, reord
 
 [Ver demo](https://gabrielmoreiradata.github.io/mapeador-imagens-excel/)
 
-**Também:** [Exercícios e projetos em Python](https://github.com/GabrielMoreiraData/academico-python) · [Estudos de Engenharia de Dados](https://github.com/GabrielMoreiraData/estudos-python-engenharia-de-dados)
+**Também:** [Exercícios e projetos em Python](https://github.com/GabrielMoreiraData/academico-python) · [Estudos de Engenharia de Dados](https://github.com/GabrielMoreiraData/estudos-engenharia-de-dados)
 
 ## Onde me encontrar
 
